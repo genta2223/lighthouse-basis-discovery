@@ -1,14 +1,25 @@
 ================================================================================
-INDEPENDENT EXACT VERIFICATION: 3x3 MATRIX MULTIPLICATION RANK-23 SCHEME (EXP4)
+INDEPENDENT EXACT Z-TENSOR VERIFICATION CERTIFICATE (EXP4 R<=23 & EXP3 R<=7)
 ================================================================================
-Python Runtime       : 3.15.0
-Artifact File        : data/exp4_3x3_rank23_discovery.json
-Artifact SHA-256     : f6a6322d60f01e45173a868f144e15356eaad34f15932a663789bf81915dac09
-Seed / Sparsity      : seed=72, NNZ(U,V,W)=(49,49,49), Total NNZ=147, Additions=92
-Z/3Z Trace Symmetry  : 2 fixed + 3 x 7 cyclic orbits = 23 multiplications [VERIFIED]
-Exact Z-Tensor Check : 729/729 entries exact (27/27 ones, 702/702 zeros) [PASSED]
+Python Runtime     : 3.15.0 (assert-free `require()` guards; python -O invariant)
+Verification Scope : Exact integer entrywise tensor reconstruction establishing
+                     constructive upper bounds rank(T_{MM_3}) <= 23 (729/729 entries)
+                     and rank(T_{MM_2}) <= 7 (64/64 entries). Does NOT claim lower
+                     bounds or rank minimality.
+Artifact Checksums : 20/20 files in data/CHECKSUMS.sha256 verified [OK]
 
-Explicit 23 Multiplications over any Commutative Ring:
+--------------------------------------------------------------------------------
+1. 3x3 MATRIX MULTIPLICATION RANK-23 SCHEME AUDIT (EXP4 — UPPER BOUND ONLY)
+--------------------------------------------------------------------------------
+  Artifact File        : data/exp4_3x3_rank23_discovery.json
+  Artifact SHA-256     : f6a6322d60f01e45173a868f144e15356eaad34f15932a663789bf81915dac09
+  Seed / Sparsity      : seed=72, NNZ(U,V,W)=(49,49,49), Total NNZ=147, Additions=92
+  Z/3Z Trace Symmetry  : 2 fixed + 3 x 7 cyclic orbits = 23 multiplications [VERIFIED]
+  Exact Z-Tensor Check : 729/729 entries exact (27/27 ones, 702/702 zeros) [PASSED]
+  Proven Claim Scope   : Exact constructive UPPER BOUND rank(T_{MM_3}) <= 23 over Z
+                         (valid over any commutative ring; NOT a proof of minimality).
+
+Explicit 23 Bilinear Multiplications:
   M_01 = (a22+a33) * (b22+b33)
   M_02 = (a11) * (b11)
   M_03 = (a21) * (b13)
@@ -43,6 +54,15 @@ Explicit 9 Output Recombinations (C = A B):
   c31 = M_04-M_08+M_09-M_13+M_15+M_17-M_18-M_20
   c32 = M_07+M_11-M_20-M_22-M_23
   c33 = M_01+M_09-M_11+M_14+M_22+M_23
+
+--------------------------------------------------------------------------------
+2. COMPANION 2x2 RANK-7 STRASSEN SCHEME AUDIT (EXP3 — UPPER BOUND ONLY)
+--------------------------------------------------------------------------------
+  Artifact File        : data/exp3_strassen_7mult_discovery.json (SHA-256=2eea6daa9c97b2c5...)
+  Sparsity / Ops       : NNZ=36, Naive Additions=18, entries in {-1, 0, +1}
+  Exact Z-Tensor Check : 64/64 entries exact (8/8 ones, 56/56 zeros) [PASSED]
+  Proven Claim Scope   : Exact constructive UPPER BOUND rank(T_{MM_2}) <= 7 over Z
+                         (does NOT by itself prove minimality / lower bound >= 7).
 ================================================================================
-FINAL VERDICT: ALL PASSED (729/729 EXACT OVER Z)
+FINAL VERDICT: ALL PASSED (729/729 3x3 R<=23 & 64/64 2x2 R<=7 EXACT OVER Z)
 ================================================================================

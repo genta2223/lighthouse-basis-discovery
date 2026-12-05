@@ -52,12 +52,12 @@ lighthouse-basis-discovery/
 
 ---
 
-## Independent Verification of the $3 \times 3$ Rank-23 Tensor Decomposition
+## Independent Exact Verification of Matrix Multiplication Upper Bounds
 
-To independently verify from pure integer arithmetic that the factor matrices $U, V, W \in \{-1, 0, +1\}^{9 \times 23}$ in `data/exp4_3x3_rank23_discovery.json` reconstruct all $9 \times 9 \times 9 = 729$ entries of the $3 \times 3$ matrix multiplication tensor $T_{ijk}$ over $\mathbb{Z}$:
+To independently verify from pure integer arithmetic (`python -O` safe, zero `assert` statements) that the factor matrices $U, V, W \in \{-1, 0, +1\}^{9 \times 23}$ in `data/exp4_3x3_rank23_discovery.json` reconstruct all $9 \times 9 \times 9 = 729$ entries of $T_{\mathrm{MM}_3}$ over $\mathbb{Z}$ (constructive upper bound $\operatorname{rank}(T_{\mathrm{MM}_3}) \le 23$, not a lower-bound proof), alongside the $64/64$ integer check for `data/exp3_strassen_7mult_discovery.json` ($\operatorname{rank}(T_{\mathrm{MM}_2}) \le 7$) and `data/CHECKSUMS.sha256`:
 
 ```bash
-python scripts/verify_mm3x3_rank23.py
+python -O scripts/verify_mm3x3_rank23.py
 ```
 
-This script outputs all $23$ bilinear multiplications and $9$ output combinations explicitly to `data/mm3x3_rank23_verification_certificate.txt` and exits with `FINAL VERDICT: ALL PASSED (729/729 EXACT OVER Z)`.
+This script outputs all $23$ bilinear multiplications and $9$ output combinations explicitly to `data/mm3x3_rank23_verification_certificate.txt` and exits with `FINAL VERDICT: ALL PASSED (729/729 3x3 R<=23 & 64/64 2x2 R<=7 EXACT OVER Z)`.
