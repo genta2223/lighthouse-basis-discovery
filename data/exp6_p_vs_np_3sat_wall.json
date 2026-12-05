@@ -1,0 +1,155 @@
+{
+  "N": 50,
+  "B_seeds": 64,
+  "N_inst": 10,
+  "device": "cuda",
+  "random_3sat": [
+    {
+      "alpha": 1.5,
+      "M": 75,
+      "inst_solve_pct": 100.0,
+      "seed_solve_pct": 98.28,
+      "avg_min_viol": 0.0,
+      "eff_dim": 27.74
+    },
+    {
+      "alpha": 2.5,
+      "M": 125,
+      "inst_solve_pct": 100.0,
+      "seed_solve_pct": 74.06,
+      "avg_min_viol": 0.0,
+      "eff_dim": 28.85
+    },
+    {
+      "alpha": 3.2,
+      "M": 160,
+      "inst_solve_pct": 100.0,
+      "seed_solve_pct": 32.03,
+      "avg_min_viol": 0.0,
+      "eff_dim": 29.01
+    },
+    {
+      "alpha": 3.86,
+      "M": 193,
+      "inst_solve_pct": 60.0,
+      "seed_solve_pct": 8.28,
+      "avg_min_viol": 0.4,
+      "eff_dim": 29.51
+    },
+    {
+      "alpha": 4.26,
+      "M": 213,
+      "inst_solve_pct": 30.0,
+      "seed_solve_pct": 1.41,
+      "avg_min_viol": 0.7,
+      "eff_dim": 29.67
+    },
+    {
+      "alpha": 4.6,
+      "M": 230,
+      "inst_solve_pct": 10.0,
+      "seed_solve_pct": 2.19,
+      "avg_min_viol": 1.2,
+      "eff_dim": 29.07
+    },
+    {
+      "alpha": 5.2,
+      "M": 260,
+      "inst_solve_pct": 0.0,
+      "seed_solve_pct": 0.0,
+      "avg_min_viol": 2.6,
+      "eff_dim": 29.73
+    },
+    {
+      "alpha": 6.5,
+      "M": 325,
+      "inst_solve_pct": 0.0,
+      "seed_solve_pct": 0.0,
+      "avg_min_viol": 6.8,
+      "eff_dim": 29.47
+    },
+    {
+      "alpha": 8.0,
+      "M": 400,
+      "inst_solve_pct": 0.0,
+      "seed_solve_pct": 0.0,
+      "avg_min_viol": 11.1,
+      "eff_dim": 29.97
+    }
+  ],
+  "planted_3sat": [
+    {
+      "alpha": 1.5,
+      "M": 75,
+      "inst_solve_pct": 100.0,
+      "seed_solve_pct": 99.22,
+      "avg_min_viol": 0.0,
+      "eff_dim": 27.61
+    },
+    {
+      "alpha": 2.5,
+      "M": 125,
+      "inst_solve_pct": 100.0,
+      "seed_solve_pct": 85.16,
+      "avg_min_viol": 0.0,
+      "eff_dim": 29.28
+    },
+    {
+      "alpha": 3.2,
+      "M": 160,
+      "inst_solve_pct": 100.0,
+      "seed_solve_pct": 54.69,
+      "avg_min_viol": 0.0,
+      "eff_dim": 28.6
+    },
+    {
+      "alpha": 3.86,
+      "M": 193,
+      "inst_solve_pct": 90.0,
+      "seed_solve_pct": 21.88,
+      "avg_min_viol": 0.1,
+      "eff_dim": 28.9
+    },
+    {
+      "alpha": 4.26,
+      "M": 213,
+      "inst_solve_pct": 100.0,
+      "seed_solve_pct": 17.97,
+      "avg_min_viol": 0.0,
+      "eff_dim": 29.32
+    },
+    {
+      "alpha": 4.6,
+      "M": 230,
+      "inst_solve_pct": 80.0,
+      "seed_solve_pct": 19.06,
+      "avg_min_viol": 0.2,
+      "eff_dim": 29.44
+    },
+    {
+      "alpha": 5.2,
+      "M": 260,
+      "inst_solve_pct": 100.0,
+      "seed_solve_pct": 14.37,
+      "avg_min_viol": 0.0,
+      "eff_dim": 29.4
+    },
+    {
+      "alpha": 6.5,
+      "M": 325,
+      "inst_solve_pct": 100.0,
+      "seed_solve_pct": 27.19,
+      "avg_min_viol": 0.0,
+      "eff_dim": 29.46
+    },
+    {
+      "alpha": 8.0,
+      "M": 400,
+      "inst_solve_pct": 90.0,
+      "seed_solve_pct": 30.63,
+      "avg_min_viol": 0.1,
+      "eff_dim": 29.36
+    }
+  ],
+  "plot_path": "/content/drive/MyDrive/hodge/lighthouse_20261204/exp6_p_vs_np_3sat_wall.png"
+}

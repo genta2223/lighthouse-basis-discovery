@@ -1,0 +1,144 @@
+{
+  "p_max": 2500,
+  "n_primes": 365,
+  "eff_dim_ap_svd": 15.8062,
+  "curves": [
+    {
+      "label": "11a1",
+      "conductor": 11,
+      "true_rank": 0,
+      "sha": 1,
+      "euler_slope_r_hat": -0.0527,
+      "final_log_prod": 0.3891
+    },
+    {
+      "label": "14a1",
+      "conductor": 14,
+      "true_rank": 0,
+      "sha": 1,
+      "euler_slope_r_hat": 0.0629,
+      "final_log_prod": 0.579
+    },
+    {
+      "label": "15a1",
+      "conductor": 15,
+      "true_rank": 0,
+      "sha": 1,
+      "euler_slope_r_hat": 0.0795,
+      "final_log_prod": 0.576
+    },
+    {
+      "label": "17a1",
+      "conductor": 17,
+      "true_rank": 0,
+      "sha": 1,
+      "euler_slope_r_hat": -0.0769,
+      "final_log_prod": 0.3033
+    },
+    {
+      "label": "19a1",
+      "conductor": 19,
+      "true_rank": 0,
+      "sha": 1,
+      "euler_slope_r_hat": -0.0957,
+      "final_log_prod": 0.0805
+    },
+    {
+      "label": "32a1",
+      "conductor": 32,
+      "true_rank": 0,
+      "sha": 1,
+      "euler_slope_r_hat": 0.2081,
+      "final_log_prod": 0.405
+    },
+    {
+      "label": "571a1",
+      "conductor": 571,
+      "true_rank": 0,
+      "sha": 4,
+      "euler_slope_r_hat": -0.2427,
+      "final_log_prod": -0.3918
+    },
+    {
+      "label": "681b1",
+      "conductor": 681,
+      "true_rank": 0,
+      "sha": 9,
+      "euler_slope_r_hat": 0.4268,
+      "final_log_prod": -0.4795
+    },
+    {
+      "label": "37a1",
+      "conductor": 37,
+      "true_rank": 1,
+      "sha": 1,
+      "euler_slope_r_hat": 1.1188,
+      "final_log_prod": 2.5447
+    },
+    {
+      "label": "43a1",
+      "conductor": 43,
+      "true_rank": 1,
+      "sha": 1,
+      "euler_slope_r_hat": 0.9776,
+      "final_log_prod": 2.3708
+    },
+    {
+      "label": "53a1",
+      "conductor": 53,
+      "true_rank": 1,
+      "sha": 1,
+      "euler_slope_r_hat": 1.2218,
+      "final_log_prod": 2.1801
+    },
+    {
+      "label": "58a1",
+      "conductor": 58,
+      "true_rank": 1,
+      "sha": 1,
+      "euler_slope_r_hat": 1.1639,
+      "final_log_prod": 2.5019
+    },
+    {
+      "label": "61a1",
+      "conductor": 61,
+      "true_rank": 1,
+      "sha": 1,
+      "euler_slope_r_hat": 1.2603,
+      "final_log_prod": 2.3966
+    },
+    {
+      "label": "389a1",
+      "conductor": 389,
+      "true_rank": 2,
+      "sha": 1,
+      "euler_slope_r_hat": 2.3553,
+      "final_log_prod": 4.2443
+    },
+    {
+      "label": "433a1",
+      "conductor": 433,
+      "true_rank": 2,
+      "sha": 1,
+      "euler_slope_r_hat": 2.332,
+      "final_log_prod": 4.2337
+    },
+    {
+      "label": "446d1",
+      "conductor": 446,
+      "true_rank": 2,
+      "sha": 1,
+      "euler_slope_r_hat": 0.9678,
+      "final_log_prod": 1.9004
+    },
+    {
+      "label": "5077a1",
+      "conductor": 5077,
+      "true_rank": 3,
+      "sha": 1,
+      "euler_slope_r_hat": 3.3317,
+      "final_log_prod": 5.8208
+    }
+  ],
+  "plot_path": "/content/drive/MyDrive/hodge/lighthouse_20261204/exp7_bsd_euler_and_sha_trap.png"
+}

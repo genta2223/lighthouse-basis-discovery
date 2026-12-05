@@ -1,0 +1,13 @@
+{
+  "n_families": 80,
+  "euler_preserved": "80/80",
+  "birth_death_adjacent_idx": "169/169",
+  "critical_value_crossings": 303,
+  "pos_exponent_mean": 0.500014,
+  "pos_exponent_std": 7.2e-05,
+  "val_cusp_exponent_mean": 1.500028,
+  "val_cusp_exponent_std": 8.8e-05,
+  "min_abs_f3": 1.5237,
+  "median_abs_f3": 7.6447,
+  "plot_path": "/content/drive/MyDrive/hodge/lighthouse_20261204/exp9_cerf_theory_rediscovery.png"
+}

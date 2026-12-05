@@ -1,0 +1,79 @@
+{
+  "device": "cuda",
+  "exp2_general_relativity": {
+    "rs_true": 2.0,
+    "rs_extrapolated": 2.006584,
+    "rs_rel_err": 0.00329,
+    "err_g_tt": 0.0132,
+    "err_g_rr": 0.0576,
+    "err_g_pp": 0.0256,
+    "einstein_vacuum_gtt_grr": -0.995871
+  },
+  "exp2p_kepler_conservation": {
+    "singular_value_gap_5_to_4": 772.1,
+    "n_conserved_laws_found": 4,
+    "laws": [
+      {
+        "law_id": 1,
+        "terms": [
+          [
+            "vx^2",
+            1.0
+          ],
+          [
+            "vy^2",
+            0.9999
+          ],
+          [
+            "1/r",
+            -1.9999
+          ]
+        ],
+        "expression": "(+1.0000)*vx^2 + (+0.9999)*vy^2 + (-1.9999)*1/r"
+      },
+      {
+        "law_id": 2,
+        "terms": [
+          [
+            "x*vy",
+            1.0
+          ],
+          [
+            "y*vx",
+            -1.0
+          ]
+        ],
+        "expression": "(+1.0000)*x*vy + (-1.0000)*y*vx"
+      },
+      {
+        "law_id": 3,
+        "terms": [
+          [
+            "x/r",
+            1.0
+          ],
+          [
+            "vy*L",
+            -1.0
+          ]
+        ],
+        "expression": "(+1.0000)*x/r + (-1.0000)*vy*L"
+      },
+      {
+        "law_id": 4,
+        "terms": [
+          [
+            "y/r",
+            1.0
+          ],
+          [
+            "vx*L",
+            0.9999
+          ]
+        ],
+        "expression": "(+1.0000)*y/r + (+0.9999)*vx*L"
+      }
+    ]
+  },
+  "plot_path": "/content/drive/MyDrive/hodge/lighthouse_20261204/exp2_gr_and_kepler_discovery.png"
+}

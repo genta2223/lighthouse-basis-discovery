@@ -1,0 +1,67 @@
+{
+  "su2_ricci_flow": {
+    "init_aniso": 32.0,
+    "final_aniso": 1.007415,
+    "final_g": [
+      1.002465,
+      1.00243,
+      0.995086
+    ]
+  },
+  "dumbbell_neckpinch": {
+    "mild_ratio_init_end": [
+      1.0,
+      1.0
+    ],
+    "thin_ratio_init_end": [
+      0.3815,
+      0.071
+    ],
+    "pinch_time": 0.01535
+  },
+  "homology_sphere_audit": [
+    {
+      "name": "S^3 (3-Sphere)",
+      "H1_order": 1,
+      "hom_A5": 0,
+      "hom_PSL2_7": 0,
+      "diagnosis": "Baseline (Simply Connected)"
+    },
+    {
+      "name": "Lens L(5,1)",
+      "H1_order": 5,
+      "hom_A5": 24,
+      "hom_PSL2_7": 0,
+      "diagnosis": "Detected by Linear H_1"
+    },
+    {
+      "name": "Lens L(7,1)",
+      "H1_order": 7,
+      "hom_A5": 0,
+      "hom_PSL2_7": 48,
+      "diagnosis": "Detected by Linear H_1"
+    },
+    {
+      "name": "Poincare Sigma(2,3,5)",
+      "H1_order": 1,
+      "hom_A5": 120,
+      "hom_PSL2_7": 0,
+      "diagnosis": "H_1 BLIND! -> Caught by Non-Abelian Beam"
+    },
+    {
+      "name": "Brieskorn Sigma(2,3,7)",
+      "H1_order": 1,
+      "hom_A5": 0,
+      "hom_PSL2_7": 336,
+      "diagnosis": "H_1 BLIND! -> Caught by Non-Abelian Beam"
+    },
+    {
+      "name": "Brieskorn Sigma(2,3,11)",
+      "H1_order": 1,
+      "hom_A5": 0,
+      "hom_PSL2_7": 0,
+      "diagnosis": "H_1 & {A_5,PSL(2,7)} BLIND! (Dictionary Gap)"
+    }
+  ],
+  "plot_path": "/content/drive/MyDrive/hodge/lighthouse_20261204/exp8_poincare_ricci_and_homology_spheres.png"
+}

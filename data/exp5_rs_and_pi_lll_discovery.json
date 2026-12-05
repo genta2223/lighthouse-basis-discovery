@@ -1,0 +1,41 @@
+{
+  "exp7_reed_solomon": {
+    "field": 17,
+    "N": 16,
+    "K": 8,
+    "discovered_zero_bins": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "t4_error_recovery": "100/100",
+    "success_rate": 1.0
+  },
+  "exp8_pi_lll": {
+    "bbp_relation": {
+      "pi": 1,
+      "S_1": -4,
+      "S_2": 0,
+      "S_3": 0,
+      "S_4": 2,
+      "S_5": 1,
+      "S_6": 1,
+      "S_7": 0
+    },
+    "bbp_residual": 1.9e-74,
+    "machin_relation": {
+      "pi/4": 1,
+      "atan(1/5)": -4,
+      "atan(1/239)": 1,
+      "atan(1/7)": 0,
+      "atan(1/11)": 0
+    },
+    "machin_residual": 2.44e-74
+  },
+  "plot_path": "/content/drive/MyDrive/hodge/lighthouse_20261204/exp5_rs_and_pi_lll_discovery.png"
+}

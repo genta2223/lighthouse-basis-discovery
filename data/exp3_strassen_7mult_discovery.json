@@ -1,0 +1,45 @@
+{
+  "device": "cuda",
+  "rank_scan": {
+    "5": {
+      "B": 32,
+      "min_cont_err": 1.430328,
+      "n_exact_hits": 0
+    },
+    "6": {
+      "B": 32,
+      "min_cont_err": 1.0,
+      "n_exact_hits": 0
+    },
+    "7": {
+      "B": 128,
+      "min_cont_err": 0.0,
+      "n_exact_hits": 77
+    },
+    "8": {
+      "B": 32,
+      "min_cont_err": 0.0,
+      "n_exact_hits": 20
+    }
+  },
+  "best_r7_nnz": 36,
+  "best_r7_additions": 18,
+  "exact_Z_proof": true,
+  "random_1000_max_err": 2e-15,
+  "M_equations": [
+    "M_1 = (-a21-a22) * (b11)",
+    "M_2 = (a11+a12) * (-b22)",
+    "M_3 = (a11) * (-b12+b22)",
+    "M_4 = (-a11-a21) * (-b11+b12)",
+    "M_5 = (a22) * (b11-b21)",
+    "M_6 = (a11-a22) * (-b11+b22)",
+    "M_7 = (a12+a22) * (b21-b22)"
+  ],
+  "C_equations": [
+    "c11 = -M_2+M_5-M_6+M_7",
+    "c12 = -M_2-M_3",
+    "c21 = -M_1-M_5",
+    "c22 = -M_1+M_3-M_4-M_6"
+  ],
+  "plot_path": "/content/drive/MyDrive/hodge/lighthouse_20261204/exp3_strassen_7mult_discovery.png"
+}
