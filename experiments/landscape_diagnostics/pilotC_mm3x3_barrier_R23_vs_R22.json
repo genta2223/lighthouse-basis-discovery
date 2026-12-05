@@ -1,0 +1,30 @@
+{
+  "pilot": "C_barrier_vs_valley_detector",
+  "verdict_R22": "STRUCTURAL / QUANTIZATION BARRIER (cont_ratio=2.90x, quant_gap=+1)",
+  "R23": {
+    "rank": 23,
+    "n_seeds": 256,
+    "steps": 1200,
+    "elapsed_s": 3.7,
+    "cont_loss_min": 0.1396198868751526,
+    "cont_loss_p05": 0.277802050113678,
+    "cont_loss_median": 0.6002161502838135,
+    "quant_mismatch_min": 4,
+    "quant_mismatch_median": 53.5,
+    "exact_hits_0_mismatch": 0,
+    "scaling_exponent_alpha": 0.2359
+  },
+  "R22": {
+    "rank": 22,
+    "n_seeds": 256,
+    "steps": 1200,
+    "elapsed_s": 8.55,
+    "cont_loss_min": 0.40506303310394287,
+    "cont_loss_p05": 0.7472444772720337,
+    "cont_loss_median": 1.5143495798110962,
+    "quant_mismatch_min": 5,
+    "quant_mismatch_median": 56.5,
+    "exact_hits_0_mismatch": 0,
+    "scaling_exponent_alpha": 0.2508
+  }
+}

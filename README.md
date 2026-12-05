@@ -46,9 +46,24 @@ lighthouse-basis-discovery/
 │   ├── exp9_cerf_theory_rediscovery.json
 │   └── figures/
 │       └── exp1..exp9 *.png (10 figures)
+├── experiments/
+│   └── landscape_diagnostics/
+│       ├── CHECKSUMS.sha256
+│       ├── pilotC_mm3x3_barrier_R23_vs_R22.json
+│       ├── pilotC_mm3x3_barrier_R23_vs_R22.png
+│       └── run_pilotC_barrier_diagnostics.py
 └── logs/
     └── lighthouse_20261204_log.jsonl
 ```
+
+---
+
+## Optimization Landscape Diagnostics (`experiments/landscape_diagnostics/`)
+
+The directory `experiments/landscape_diagnostics/` contains empirical optimization trajectory diagnostics comparing $R = 23$ vs $R = 22$ across $256$ parallel GPU trajectories (`pilotC_mm3x3_barrier_R23_vs_R22.json` / `.png`, reproduced by `run_pilotC_barrier_diagnostics.py`):
+
+- Compares continuous reconstruction residuals ($\min = 0.1396$ at $R = 23$ vs $0.4051$ at $R = 22$, a $2.90\times$ floor increase), ternary quantization entry mismatches ($\min = 4$ vs $5$), and extreme-value tail scaling exponents ($\alpha \approx 0.236$ vs $0.251$).
+- **Scope Note**: These measurements serve solely as **empirical structural and quantization barrier diagnostics** of the non-convex optimization landscape and **do not constitute a mathematical proof of any tensor-rank lower bound**.
 
 ---
 
