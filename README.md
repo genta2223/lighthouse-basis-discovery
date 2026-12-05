@@ -60,10 +60,10 @@ lighthouse-basis-discovery/
 
 ## Optimization Landscape Diagnostics (`experiments/landscape_diagnostics/`)
 
-The directory `experiments/landscape_diagnostics/` contains empirical optimization trajectory diagnostics comparing $R = 23$ vs $R = 22$ across $256$ parallel GPU trajectories (`pilotC_mm3x3_barrier_R23_vs_R22.json` / `.png`, reproduced by `run_pilotC_barrier_diagnostics.py`):
+The directory `experiments/landscape_diagnostics/` contains empirical optimization trajectory diagnostics comparing $R = 23$ vs $R = 22$ across $256$ parallel unconstrained GPU trajectories (`pilotC_mm3x3_barrier_R23_vs_R22.json` / `.png`, reproduced by `run_pilotC_barrier_diagnostics.py`):
 
-- Compares continuous reconstruction residuals ($\min = 0.1396$ at $R = 23$ vs $0.4051$ at $R = 22$, a $2.90\times$ floor increase), ternary quantization entry mismatches ($\min = 4$ vs $5$), and extreme-value tail scaling exponents ($\alpha \approx 0.236$ vs $0.251$).
-- **Scope Note**: These measurements serve solely as **empirical structural and quantization barrier diagnostics** of the non-convex optimization landscape and **do not constitute a mathematical proof of any tensor-rank lower bound**.
+- Compares final **squared Frobenius loss** $\|T - \widehat{T}\|_F^2$ ($\min = 0.1396$ at $R = 23$ vs $0.4051$ at $R = 22$, a **$2.90\times$ increase in the smallest observed final loss**), ternary quantization entry mismatches ($\min = 4$ vs $5$), and multi-seed extreme-value scaling exponents ($\alpha \approx 0.236$ vs $0.251$).
+- **Scope & Interpretation Caveat**: The verdict string `STRUCTURAL / QUANTIZATION BARRIER` in the diagnostic output is purely an **empirical threshold label**. It **does not constitute a proof of any tensor-rank lower bound, border-rank lower bound, or strictly positive optimal residual**. Notably, even at $R = 23$—where exact integer decompositions exist (cf. Exp 4 via $\mathbb{Z}/3\mathbb{Z}$ symmetry)—this unconstrained $256$-trajectory baseline yielded $0$ exact quantized hits (`exact_hits_0_mismatch = 0`).
 
 ---
 

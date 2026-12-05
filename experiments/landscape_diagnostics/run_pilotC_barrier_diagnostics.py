@@ -4,10 +4,13 @@
 Scope Note:
   This empirical script evaluates 256 parallel gradient trajectories on the 3x3 matrix
   multiplication tensor T_{MM_3} (shape 9 x 9 x 9) at rank R = 23 and rank R = 22,
-  measuring continuous L2 residuals, ternary {-1, 0, +1} quantization mismatches, and
-  multi-seed extreme-value decay exponents. These metrics diagnose structural and
-  quantization barriers in the non-convex optimization landscape and do NOT constitute
-  a mathematical proof of any tensor-rank lower bound.
+  measuring continuous squared Frobenius loss (||T - T_hat||_F^2), ternary {-1, 0, +1}
+  quantization mismatches, and multi-seed extreme-value decay exponents.
+  The label `STRUCTURAL / QUANTIZATION BARRIER` is purely an empirical threshold
+  classification; it does NOT constitute a proof of any tensor-rank lower bound,
+  border-rank lower bound, or strictly positive optimal residual (indeed, even at R = 23,
+  where exact integer decompositions exist, this unconstrained 256-seed setup yields
+  0 exact quantized solutions).
 """
 
 from __future__ import annotations
@@ -159,10 +162,10 @@ def main() -> int:
     print("=" * 80)
     for r in (res23, res22):
         print(f"[Rank {r['rank']:2d}] ({r['n_seeds']} seeds, {r['elapsed_s']}s)")
-        print(f"  Continuous L2 Loss   : min={r['cont_loss_min']:.5f} | p05={r['cont_loss_p05']:.5f} | med={r['cont_loss_median']:.5f}")
-        print(f"  Quantized Mismatches : min={r['quant_mismatch_min']:3d}/729 | med={r['quant_mismatch_median']:.1f}/729 | exact(0)={r['exact_hits_0_mismatch']}")
-        print(f"  Extreme Decay Rate a : {r['scaling_exponent_alpha']:.4f}")
-    print(f"DIAGNOSTIC CLASSIFICATION (R=22): {verdict}")
+        print(f"  Squared Frobenius Loss : min={r['cont_loss_min']:.5f} | p05={r['cont_loss_p05']:.5f} | med={r['cont_loss_median']:.5f}")
+        print(f"  Quantized Mismatches   : min={r['quant_mismatch_min']:3d}/729 | med={r['quant_mismatch_median']:.1f}/729 | exact(0)={r['exact_hits_0_mismatch']}")
+        print(f"  Extreme Decay Rate a   : {r['scaling_exponent_alpha']:.4f}")
+    print(f"EMPIRICAL THRESHOLD LABEL (R=22): {verdict}")
 
     json_report = {
         "pilot": "C_barrier_vs_valley_detector",
@@ -177,8 +180,8 @@ def main() -> int:
     ax = axes[0]
     ax.hist(res23["cont_losses"], bins=30, alpha=0.55, label="R=23 (Ref)", color="#1f77b4")
     ax.hist(res22["cont_losses"], bins=30, alpha=0.55, label="R=22 (Target)", color="#d62728")
-    ax.set_title("Continuous L2 Residual Distribution")
-    ax.set_xlabel("Final L2 Loss")
+    ax.set_title("Squared Frobenius Loss Distribution")
+    ax.set_xlabel(r"Final Squared Frobenius Loss $\|T - \widehat{T}\|_F^2$")
     ax.set_ylabel("Seed Count")
     ax.legend()
     ax.grid(alpha=0.25)
@@ -198,7 +201,7 @@ def main() -> int:
     ax.loglog(ks_all, res22["mean_min_curve"], lw=2, label=f"R=22 (alpha={res22['scaling_exponent_alpha']:.2f})", color="#d62728")
     ax.set_title("Extreme-Value Scaling: E[min loss] vs Seeds N")
     ax.set_xlabel("Number of Parallel Seeds N")
-    ax.set_ylabel("Expected Best L2 Loss")
+    ax.set_ylabel("Expected Best Squared Frobenius Loss")
     ax.legend()
     ax.grid(alpha=0.25, which="both")
 
